@@ -8,11 +8,24 @@
   <a href="#lang-ja">日本語</a>
 </p>
 
+> [!IMPORTANT]
+> **全新下一代 [MisaRin2](https://github.com/AimesSoft/MisaRin2) 已正式开源！** *(Next-Gen **MisaRin2** is now open source!)*
+>
+> 前往 **[AimesSoft/MisaRin2](https://github.com/AimesSoft/MisaRin2)** 体验全面革新的下一代版本：
+> - **Rust + [Bern](https://github.com/AimesSoft/Bern) 全新原生重写**：macOS SwiftUI + Metal / Windows WinUI 3 + 240Hz 独立渲染线程 / Linux GTK4
+> - **性能与架构全面跃升**：大画笔与喷枪百倍级性能跃升、`64×64` 分块零拷贝增量撤销
+> - **专业创作与格式兼容**：专业暗房界面，兼容 `.rin` / `.psd` 工程
+>
+> **[前往 MisaRin2 仓库 →](https://github.com/AimesSoft/MisaRin2)** ｜ **[下载最新安装包 (Releases)](https://github.com/AimesSoft/MisaRin2/releases)**
+
 <img width="1470" height="879" alt="Misa Rin screenshot" src="https://github.com/user-attachments/assets/b524add6-66ab-4567-889c-9f9e076ec737" />
 
 <a id="lang-zh-cn"></a>
 
 ## 简体中文
+
+> [!TIP]
+> **下一代 MisaRin2 现已开源**：欢迎前往 **[AimesSoft/MisaRin2](https://github.com/AimesSoft/MisaRin2)** 体验基于 **Rust + [Bern](https://github.com/AimesSoft/Bern)** 原生重写的全新版本（大画笔与喷枪百倍级性能跃升、`64×64` 分块零拷贝增量撤销、专业暗房界面，兼容 `.rin` / `.psd` 工程），或直接前往 **[Releases](https://github.com/AimesSoft/MisaRin2/releases)** 下载最新安装包。
 
 Misa Rin 是一款基于 Rust (WGPU) 与 Flutter 开发的高性能数字绘画与像素创作软件。其核心架构采用 **Rust CPU 光栅化 + WGPU 渲染管线** 的混合模式，既保证了笔刷运算的像素级精度，又实现了秒级启动与极致流畅的交互体验。
 
@@ -92,6 +105,9 @@ Misa Rin 致力于探索 Flutter 在高性能图形领域的极限。
 
 ## 繁體中文
 
+> [!TIP]
+> **下一代 MisaRin2 現已開源**：歡迎前往 **[AimesSoft/MisaRin2](https://github.com/AimesSoft/MisaRin2)** 體驗基於 **Rust + [Bern](https://github.com/AimesSoft/Bern)** 原生重寫的全新版本（大筆刷與噴槍百倍級效能躍升、`64×64` 分塊零拷貝增量撤銷、專業暗房介面，並相容 `.rin` / `.psd` 專案），或直接前往 **[Releases](https://github.com/AimesSoft/MisaRin2/releases)** 下載最新安裝包。
+
 Misa Rin 是一款基於 Rust (WGPU) 與 Flutter 開發的高效能數位繪畫與像素創作軟體。其核心架構採用 **Rust CPU 光柵化 + WGPU 渲染管線** 的混合模式，既保證了筆刷運算的像素級精度，又實現了秒級啟動與極致流暢的互動體驗。
 
 無論是像素畫、賽璐璐風格插畫，還是工業級二值化生產，都可以在這個統一的、無限邊界的畫布中高效完成。
@@ -169,6 +185,9 @@ Misa Rin 致力於探索 Flutter 在高效能圖形領域的極限。
 <a id="lang-en"></a>
 
 ## English
+
+> [!TIP]
+> **Next-Gen MisaRin2 Is Now Open Source**: Check out **[AimesSoft/MisaRin2](https://github.com/AimesSoft/MisaRin2)** — a ground-up native rewrite in **Rust + [Bern](https://github.com/AimesSoft/Bern)** (macOS SwiftUI + Metal, Windows WinUI 3 + dedicated 240Hz render thread, Linux GTK4) delivering 100× faster large-brush & airbrush rendering, `64×64` tile zero-copy incremental undo, a pro darkroom UI, and `.rin` / `.psd` compatibility. Download the latest builds on **[Releases](https://github.com/AimesSoft/MisaRin2/releases)**.
 
 Misa Rin is a high-performance digital painting and pixel art software built with Rust (WGPU) and Flutter. Its core architecture employs a hybrid mode of **Rust CPU Rasterization + WGPU Render Pipeline**, ensuring pixel-perfect precision for brush operations while achieving instant startup and an ultra-smooth interactive experience.
 
@@ -248,6 +267,9 @@ Released under the **MIT License** — feel free to download, modify, and share.
 
 ## 한국어
 
+> [!TIP]
+> **차세대 MisaRin2가 오픈소스로 공개되었습니다**: **Rust + [Bern](https://github.com/AimesSoft/Bern)** 기반으로 완전히 새롭게 네이티브 재작성된 **[AimesSoft/MisaRin2](https://github.com/AimesSoft/MisaRin2)** 를 만나보세요(대형 브러시·에어브러시 100배급 성능 도약, `64×64` 타일 제로카피 증분 실행 취소, 전문 다크룸 UI 및 `.rin` / `.psd` 프로젝트 호환). 최신 설치 파일은 **[Releases](https://github.com/AimesSoft/MisaRin2/releases)** 에서 바로 다운로드할 수 있습니다.
+
 Misa Rin은 Rust(WGPU)와 Flutter로 개발된 고성능 디지털 드로잉 및 픽셀 아트 제작 소프트웨어입니다. 핵심 아키텍처는 **Rust CPU 래스터화 + WGPU 렌더 파이프라인**의 하이브리드 모드를 채택하여, 브러시 연산의 픽셀 단위 정밀도를 보장하면서도 즉각적인 시작과 극도로 부드러운 상호작용 경험을 실현했습니다.
 
 픽셀 아트, 셀 스타일 일러스트레이션, 또는 산업용 이진화 작업까지, 이 통일된 무한 캔버스에서 효율적으로 완성할 수 있습니다.
@@ -326,6 +348,9 @@ Misa Rin은 고성능 그래픽 영역에서 Flutter의 한계를 탐구합니�
 <a id="lang-ja"></a>
 
 ## 日本語
+
+> [!TIP]
+> **次世代版 MisaRin2 がオープンソース公開されました**：**Rust + [Bern](https://github.com/AimesSoft/Bern)** でネイティブ全面刷新された **[AimesSoft/MisaRin2](https://github.com/AimesSoft/MisaRin2)** をぜひお試しください（大型ブラシ・エアブラシの100倍級高速化、`64×64` タイルによるゼロコピー差分アンドゥ、プロ仕様ダークルーム UI、`.rin` / `.psd` プロジェクト互換）。最新インストーラーは **[Releases](https://github.com/AimesSoft/MisaRin2/releases)** からダウンロードできます。
 
 Misa Rin は Rust (WGPU) と Flutter で開発された高性能なデジタルペイント／ピクセル制作ソフトです。中核となるアーキテクチャは **Rust CPU ラスタライズ + WGPU レンダリングパイプライン** のハイブリッドモードを採用し、ブラシ演算のピクセル単位の精度を保証しつつ、瞬時の起動と極めて滑らかなインタラクションを実現しました。
 
