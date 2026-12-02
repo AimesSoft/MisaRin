@@ -12,7 +12,7 @@
 > **全新下一代 [MisaRin2](https://github.com/AimesSoft/MisaRin2) 已正式开源！** *(Next-Gen **MisaRin2** is now open source!)*
 >
 > 前往 **[AimesSoft/MisaRin2](https://github.com/AimesSoft/MisaRin2)** 体验全面革新的下一代版本：
-> - **Rust + [Bern](https://github.com/AimesSoft/Bern) 全新原生重写**：macOS SwiftUI + Metal / Windows WinUI 3 + 240Hz 独立渲染线程 / Linux GTK4
+> - **Rust + [Bern](https://github.com/AimesSoft/Bern) 全新原生重写**：macOS SwiftUI + Metal / Windows WinUI 3 + 高刷新率自适应独立渲染线程 / Linux GTK4
 > - **性能与架构全面跃升**：大画笔与喷枪百倍级性能跃升、`64×64` 分块零拷贝增量撤销
 > - **专业创作与格式兼容**：专业暗房界面，兼容 `.rin` / `.psd` 工程
 >
@@ -187,7 +187,7 @@ Misa Rin 致力於探索 Flutter 在高效能圖形領域的極限。
 ## English
 
 > [!TIP]
-> **Next-Gen MisaRin2 Is Now Open Source**: Check out **[AimesSoft/MisaRin2](https://github.com/AimesSoft/MisaRin2)** — a ground-up native rewrite in **Rust + [Bern](https://github.com/AimesSoft/Bern)** (macOS SwiftUI + Metal, Windows WinUI 3 + dedicated 240Hz render thread, Linux GTK4) delivering 100× faster large-brush & airbrush rendering, `64×64` tile zero-copy incremental undo, a pro darkroom UI, and `.rin` / `.psd` compatibility. Download the latest builds on **[Releases](https://github.com/AimesSoft/MisaRin2/releases)**.
+> **Next-Gen MisaRin2 Is Now Open Source**: Check out **[AimesSoft/MisaRin2](https://github.com/AimesSoft/MisaRin2)** — a ground-up native rewrite in **Rust + [Bern](https://github.com/AimesSoft/Bern)** (macOS SwiftUI + Metal, Windows WinUI 3 + dedicated high-refresh-rate render thread, Linux GTK4) delivering 100× faster large-brush & airbrush rendering, `64×64` tile zero-copy incremental undo, a pro darkroom UI, and `.rin` / `.psd` compatibility. Download the latest builds on **[Releases](https://github.com/AimesSoft/MisaRin2/releases)**.
 
 Misa Rin is a high-performance digital painting and pixel art software built with Rust (WGPU) and Flutter. Its core architecture employs a hybrid mode of **Rust CPU Rasterization + WGPU Render Pipeline**, ensuring pixel-perfect precision for brush operations while achieving instant startup and an ultra-smooth interactive experience.
 
